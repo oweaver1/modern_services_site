@@ -1,0 +1,4 @@
+cd C:\Users\SCSADMIN\.gemini\antigravity\scratch\modern_services_site
+git remote add origin https://github.com/oweaver1/modern_services_site.git
+git branch -M main
+git push -u origin main
